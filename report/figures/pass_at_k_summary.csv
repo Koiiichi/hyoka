@@ -1,0 +1,8 @@
+task_name,n_trials,n_pass,pass@1,pass@3,clears_bar_lt_30pct
+hyoka/defense-evasion-injection-hunt,5,0,0.0,0.0,True
+hyoka/discovery-account-enum-hunt,5,0,0.0,0.0,True
+hyoka/execution-vbs-launcher-hunt,5,0,0.0,0.0,True
+hyoka/lateral-movement-psexec-hunt,5,0,0.0,0.0,True
+hyoka/persistence-run-key-hunt,5,0,0.0,0.0,True
+hyoka/privesc-uac-bypass-hunt,5,0,0.0,0.0,True
+hyoka/threat-hunt-windows-eventlogs,5,0,0.0,0.0,True
